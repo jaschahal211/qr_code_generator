@@ -71,6 +71,6 @@ app.post("/generate", (req, res) => {
 });
 
 // Use Railway port or fallback to 3000
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8080; // use Railway's port
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 
